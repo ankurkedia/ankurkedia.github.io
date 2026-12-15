@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ankur and Nikita Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:an-wedding-1@ankur-nikita-wedding
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Kolkata:20270223T191500
+DTEND;TZID=Asia/Kolkata:20270223T220000
+SUMMARY:Nikita Jiwrajka & Ankur Kedia Wedding – Sangeet
+LOCATION:Tulsian Bansal Seva Sadan\, Jhunjhunu\, Rajasthan\, India
+GEO:28.132157;75.402555
+DESCRIPTION:Sangeet. Directions: https://www.google.com/maps/dir/?api=1&destination=28.132157%2C75.402555
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Wedding event in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:an-wedding-2@ankur-nikita-wedding
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Kolkata:20270224T121500
+DTEND;TZID=Asia/Kolkata:20270224T151500
+SUMMARY:Nikita Jiwrajka & Ankur Kedia Wedding – Wedding Ceremony
+LOCATION:Tulsian Bansal Seva Sadan\, Jhunjhunu\, Rajasthan\, India
+GEO:28.132157;75.402555
+DESCRIPTION:Wedding Ceremony (Sva). Directions: https://www.google.com/maps/dir/?api=1&destination=28.132157%2C75.402555
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Wedding event in 2 hours
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:an-wedding-3@ankur-nikita-wedding
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Kolkata:20270224T191500
+DTEND;TZID=Asia/Kolkata:20270224T220000
+SUMMARY:Nikita Jiwrajka & Ankur Kedia Wedding – Reception
+LOCATION:Tulsian Bansal Seva Sadan\, Jhunjhunu\, Rajasthan\, India
+GEO:28.132157;75.402555
+DESCRIPTION:Reception. Directions: https://www.google.com/maps/dir/?api=1&destination=28.132157%2C75.402555
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Wedding event in 2 hours
+END:VALARM
+END:VEVENT
+END:VCALENDAR
